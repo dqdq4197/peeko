@@ -5,3 +5,5 @@
 | 기능 | 한 줄 설명 | 영상 | 대표 그림 | 결과물 |
 |---|---|---|---|---|
 | 세로 영상으로 채우기 | 가로로 녹화해도 9:16을 꽉 채우고, 클릭한 곳을 알아서 따라갑니다. | [fill.mp4](fill.mp4) | [fill.jpg](fill.jpg) | [fill-result.mp4](fill-result.mp4) |
+| 줌 | 스위치 하나로 클릭한 곳마다 다가갑니다. 배율과 보여 줄 곳은 나중에 고칠 수 있습니다. | [zoom.mp4](zoom.mp4) | [zoom.jpg](zoom.jpg) | |
+| 포인터 다듬기 | 이미 녹화한 영상의 포인터를 키우고, 손떨림을 고르고, 클릭을 표시합니다. | [pointer.mp4](pointer.mp4) | [pointer.jpg](pointer.jpg) | |
