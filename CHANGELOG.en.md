@@ -2,6 +2,24 @@
 
 The main changes in each version. Versions up to 0.30.0 are listed [in Korean](CHANGELOG.md).
 
+## 0.32.0 (2027-01-02)
+
+### New
+
+- **All-new sound effects.** Search 119 sounds for transitions, clicks, alerts, games, and more, and keep your favorites together. Each sound’s loudest moment lands right on your click or zoom. The earlier sounds are gone, so edits that used them open without those sounds.
+- **Hear it with the scene first.** Click a sound to play it along with the click or zoom near the playhead. Sounds that fit that moment are suggested at the top.
+- **Fine-tune every sound.** Change the volume, pitch, and fades of each effect, or swap in another sound without moving it.
+- **Add matching sounds in one click.** Peeko places fitting sounds on your clicks, zooms, and text.
+
+### Fixed
+
+- **Smoother blur.** Blurred areas in videos no longer show blocky squares, and the edges of the screen stay clean when zoomed in.
+- **Redactions leave with the window.** When a window with personal details fades out, no blurry patch stays behind and no band flashes across the screen.
+- **Cleaner background photos.** Skies and gradients no longer show blocky patterns in 4K exports. Add the photo again to apply this.
+- **Handles go away with their shape.** Handles of an arrow or box no longer stay on the video after you deselect or undo it.
+- **Marks fit large images.** Arrows, numbers, and text are no longer hairline-thin on big images from the web or a phone.
+- **Icons stay icons.** When you edit text in an image, icons next to the text are less likely to be mistaken for letters.
+
 ## 0.31.0 (2027-01-01)
 
 ### New
